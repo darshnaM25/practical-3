@@ -1,0 +1,65 @@
+
+<html>
+<head>
+    
+    <title>Practical 3</title>
+</head>
+<body>
+
+    <h1>Welcome to My Web Page</h1>
+
+
+    <marquee  direction="left">
+        Welcome 
+    </marquee>
+
+
+
+    <h2>Steps to Create a Web Page</h2>
+    <ol>
+        <li>Open Notepad</li>
+        <li>Write HTML Code</li>
+        <li>Save the file with .html extension</li>
+        <li>Open in Browser</li>
+    </ol>
+
+    <hr>
+
+
+    <h2>Web Technologies</h2>
+    <ul>
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+        <li>Bootstrap</li>
+    </ul>
+
+   
+
+  
+    <h2>Web Development Terms</h2>
+    <dl>
+        <dt>HTML</dt>
+        <dd>HyperText Markup Language used to create web pages.</dd>
+
+        <dt>CSS</dt>
+        <dd>Cascading Style Sheets used for styling web pages.</dd>
+
+        <dt>JavaScript</dt>
+        <dd>A programming language used to make web pages interactive.</dd>
+    </dl>
+
+ 
+
+    
+    <h2>Visit a Website</h2>
+   
+        Click here to visit 
+        <a href="https://www.google.com" target="_blank">
+            Google
+        </a>
+
+  <img src=C:\Users\dell\Downloads\flower.jpeg>
+   
+</body>
+</html>
